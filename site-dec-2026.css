@@ -26,6 +26,7 @@ input[type=number]#age{font-size:16px;min-height:48px;width:100%;box-sizing:bord
 .holiday-banner[hidden]{display:none}
 .holiday-banner a{color:inherit;text-decoration:none}
 .holiday-banner a span{text-decoration:underline;font-weight:700;white-space:nowrap}
+.holiday-banner a.banner-extra{display:inline-block;margin-left:6px;font-weight:700;text-decoration:underline;white-space:nowrap}
 .holiday-banner button{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;background:transparent;color:#201744;font-size:26px;line-height:1;cursor:pointer}
 @media(max-width:760px){.holiday-banner{font-size:13px;padding:9px 44px 9px 12px;text-align:left}}
 .holiday-banner:not([hidden])~.stars{height:870px}
