@@ -32,3 +32,4 @@ input[type=number]#age{font-size:16px;min-height:48px;width:100%;box-sizing:bord
 .holiday-banner:not([hidden])~.stars{height:870px}
 @media(max-width:760px){.holiday-banner:not([hidden])~.stars{height:810px}}
 /* END HOLIDAY BANNER */
+.programme.python.c-cpp{background:linear-gradient(135deg,#2c4f86,#152a52)}
