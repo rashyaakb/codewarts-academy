@@ -14,7 +14,7 @@ if ('IntersectionObserver' in window && form && mobileCta) {
     mobileCta.hidden = entries[0].isIntersecting;
   }).observe(document.querySelector('#contact'));
 }
-const courseNames = {scratch: 'Scratch', minecraft: 'Minecraft Education', python: 'Python'};
+const courseNames = {scratch: 'Scratch', minecraft: 'Minecraft Education', python: 'Python Beginner', pythonadv: 'Python Advanced', c: 'C', cpp: 'C++'};
 const params = new URLSearchParams(location.search);
 const course = params.get('course');
 if (courseNames[course]) form.elements.programme.value = courseNames[course];
@@ -32,11 +32,12 @@ function campaignLabel() {
 function prepareMessage() {
   const age = form.elements.age.value;
   if (!age) return;
-  const message = `Hi Codewarts Academy! I'd like to ask about a free 30-minute coding trial.\n\nChild's age range: ${age}\nInterested in: ${form.elements.programme.value}\n\nPlease send the course fees, setup requirements and available trial times.`;
+  const message = `Hi Codewarts Academy! I'd like a free 30-minute trial.\n\nChild's age: ${age}\nInterested in: ${form.elements.programme.value}\n\nPlease send available trial times.`;
   const source = campaignLabel();
   const complete = message + (source ? `\n\nFound you through: ${source}` : '');
   document.querySelector('#prepared-message').value = complete;
   document.querySelector('#email-message').href = `mailto:codewarts@gmail.com?subject=${encodeURIComponent('Free 30-minute coding trial enquiry')}&body=${encodeURIComponent(complete)}`;
+  document.querySelector('#whatsapp-message').href = `https://wa.me/60177090340?text=${encodeURIComponent(complete)}`;
   document.querySelector('#message-result').hidden = false;
   document.querySelector('#copy-status').textContent = '';
 }
@@ -48,6 +49,8 @@ form?.addEventListener('submit', event => {
   messageField.focus();
   messageField.setSelectionRange(0, 0);
   messageField.scrollTop = 0;
+  // Open WhatsApp with the composed message. The panel below stays as a fallback (copy, email, Instagram, Facebook).
+  window.open(document.querySelector('#whatsapp-message').href, '_blank', 'noopener');
 });
 form?.addEventListener('change', () => {
   if (!document.querySelector('#message-result').hidden) prepareMessage();
