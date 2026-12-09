@@ -11,7 +11,7 @@
 .page .lede{font-size:20px;color:var(--muted)}
 .page .list{list-style:none;padding:0;margin:28px 0}
 .page .list li{padding:22px 24px;margin-bottom:16px}
-.page .list a.t{display:block;font-size:22px;font-weight:800;line-height:1.25;letter-spacing:-.01em;margin-bottom:6px;color:var(--text);text-decoration-color:var(--line)}
+.page .list a.t{display:block;padding-block:8px;font-size:22px;font-weight:800;line-height:1.25;letter-spacing:-.01em;margin-bottom:6px;color:var(--text);text-decoration-color:var(--line)}
 .page .list a.t:hover{color:var(--cyan)}
 .page .list p{margin:0;font-size:16.5px;color:var(--muted)}
 .cta-box{margin-top:2.6em}

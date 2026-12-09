@@ -39,8 +39,8 @@ pre,.rule{background:var(--navy-950);border:1px solid var(--line-soft);border-ra
 strong{color:var(--text)}
 
 /* Links: cyan, underline draws on hover */
-a{color:var(--cyan);text-decoration:underline;text-decoration-color:rgba(79,227,255,.4);text-underline-offset:4px;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .25s var(--ease),color .15s}
-a:hover{background-size:100% 1.5px}
+:where(a){color:var(--cyan);text-decoration:underline;text-decoration-color:rgba(79,227,255,.4);text-underline-offset:4px;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .25s var(--ease),color .15s}
+:where(a):hover{background-size:100% 1.5px}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,video:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
 
 /* Buttons: one pair. Primary blue, WhatsApp green (only on WhatsApp actions). Secondary is outlined. */
@@ -85,7 +85,7 @@ main{display:block}
 
 /* Holiday banner (remove later: see comment in index.html) */
 .holiday-banner{position:relative;padding-right:max(56px,calc((100% - var(--wrap))/2 + 52px));display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;padding-block:10px;background:var(--navy-950);border-bottom:1px solid var(--gold);font-size:14px;line-height:1.45;color:var(--text)}
-.holiday-banner a{color:var(--text);text-decoration-color:rgba(232,184,74,.6);padding-block:2px}
+.holiday-banner a{color:var(--text);text-decoration-color:rgba(232,184,74,.6);padding-block:13px;margin-block:-13px}
 .holiday-banner strong{color:var(--gold)}
 .holiday-banner span{color:var(--cyan);font-weight:700}
 .holiday-banner .banner-extra{color:var(--gold);font-weight:700}
@@ -221,7 +221,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--cyan)}
 
 /* Footer */
 .site-footer,footer{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding-block:32px 40px;margin-top:20px;border-top:1px solid var(--line-soft);background:var(--navy-950);color:var(--muted);font-size:15px}
-footer a:not(.brand){display:inline-flex;align-items:center;min-height:44px;color:var(--text);font-weight:600}
+footer a:not(.brand){display:inline-flex;align-items:center;min-height:44px;min-width:44px;color:var(--text);font-weight:600}
 footer p{margin:0;flex:1 1 240px}
 footer .brand{font-size:19px}
 footer>span{font-size:14px}
@@ -279,7 +279,13 @@ fieldset label:has(input:checked){border-color:var(--cyan)}
 @media(max-width:759px){
   .holiday-banner{font-size:13px}
   .hero-actions .button,.hero-actions .text-link,.fees .button,.contact-form .button{width:100%}
-  th,td{padding:12px 14px}
+  .section{padding-block:44px}
+  table{font-size:15px}
+  th,td{padding:11px 9px}
+  thead th{white-space:normal;font-size:11px}
+  .fees-table td:nth-child(2),.fees-table td:nth-child(3),.fees-table td:nth-child(4){white-space:normal}
+  .fees-table td:nth-child(3){font-size:16px}
+  caption{padding:14px 9px 4px}
   .hero-art .code-chip{font-size:12px}
   .btn{display:flex;width:100%;margin:8px 0}
   body{padding-bottom:0}
