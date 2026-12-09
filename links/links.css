@@ -1,0 +1,12 @@
+/* Link-in-bio page. Shared look comes from ../codewarts.css */
+.links{max-width:480px;margin:0 auto;padding:36px var(--gutter) 48px;text-align:center}
+.links-mascot{display:block;margin:0 auto 6px;width:120px;height:auto}
+.links h1{font-size:30px;margin:10px 0 6px}
+.sub{margin:0 0 26px;color:var(--muted);font-size:16px}
+.links .btn{flex-direction:column;gap:2px;width:100%;min-height:64px;padding:14px 18px;margin:12px 0;font-size:18px}
+.links .btn small{font-weight:400;font-size:14px;opacity:.9}
+.btn.gold{background-color:var(--gold);border-color:var(--gold);color:var(--navy-950)}
+.btn.gold:hover{background-color:#f3c963;border-color:#f3c963}
+.btn.gold small,.btn.wa small{color:inherit}
+.btn.line small{color:var(--muted)}
+.note{margin-top:26px;font-size:14px;color:var(--muted)}
